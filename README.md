@@ -1,1 +1,1 @@
-![image](https://portafolio-brayan-cruz.netlify.app/)
+![image](https://brxyxn-oss.github.io/PortfolioWEB/)
