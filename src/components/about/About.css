@@ -1,0 +1,138 @@
+.about-content {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 430px);
+    align-items: center;
+    gap: 40px;
+}
+
+.about-description {
+    color: var(--muted);
+    font-size: 20px;
+}
+
+.qualities {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    font-size: 17px;
+    font-weight: 600;
+}
+
+.qualities li {
+    width: min(320px, 100%);
+}
+
+.qualities li:not(:last-child) {
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 12px;
+}
+
+.qualities li:last-child {
+    color: var(--green);
+    font-size: 15px;
+}
+
+.technology-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.technology-card {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 18px 16px;
+}
+
+.technology-card h3 {
+    font: 700 22px/1.45 'Inter', sans-serif;
+}
+
+.technology-card p {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+@media (max-width: 767px) {
+.about-content {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 20px;
+}
+
+.about-description {
+    font-size: 16px;
+}
+
+.technology-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px 12px;
+}
+
+}
+.goal-card {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.goal-card h3 {
+    font-size: 34px;
+}
+
+.goal-card .eyebrow {
+    color: var(--green);
+}
+
+.goal-tags {
+    display: flex;
+    gap: 10px;
+}
+
+@media (max-width: 767px) {
+.goal-card h3 {
+    font-size: 23px;
+}
+
+}
+
+.github {
+    gap: 10px;
+    margin-top: 22px;
+}
+.github svg { font-size: 22px; }
+
+.conocimientos {
+    background-image: linear-gradient(100deg, #031018ef, #04131b55), url('../../assets/codigo.webp');
+    background-position: center;
+    background-size: cover;
+    border: 1px solid #27414a;
+    border-radius: 22px;
+    padding: 40px;
+    gap: 14px;
+}
+.conocimientos .section-description { color: #e2e9eb; }
+.conocimientos .eyebrow { color: var(--green); }
+.technology-grid { margin-top: 16px; }
+.technology-card {
+    align-items: center;
+    text-align: center;
+    padding: 24px 8px;
+    background: #0d171eee;
+    border-color: #37515a;
+}
+.technology-card svg { margin-bottom: 8px; }
+.technology-card p { color: #ccd6db; font-size: 14px; }
+
+@media (max-width: 767px) {
+    .conocimientos { padding: 22px 14px; }
+    .technology-grid { gap: 12px; }
+    .technology-card p { font-size: 12px; }
+    .technology-card h3 { font-size: 19px; }
+}
